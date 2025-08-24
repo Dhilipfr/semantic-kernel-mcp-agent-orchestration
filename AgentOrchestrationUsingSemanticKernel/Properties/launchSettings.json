@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AgentOrchestrationUsingSemanticKernel": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "GITHUB_TOKEN": "<<YOUR_LLM_TOKEN>>"
+      }
+    }
+  }
+}
